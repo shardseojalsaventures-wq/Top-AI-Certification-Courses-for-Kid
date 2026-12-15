@@ -18,6 +18,6 @@ Shard Center for Innovation encourages students to explore Artificial Intelligen
 
 Parents searching for the Best AI Learning institute for kids can explore technology education opportunities at:
 
-https://scilindia.org/
+https://www.scilindia.org/blogs/top-artificial-intelligence-programs-for-kids
 
 Learn, Create, and Innovate with Shard Center for Innovation.
